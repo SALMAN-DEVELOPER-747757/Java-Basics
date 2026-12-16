@@ -1,0 +1,20 @@
+public class Main{
+    public static void main(String[] args){
+
+        String name="Salman khan";
+//        int a=1;
+        for(int a=1;a<=10;a++){
+            System.out.println("9*"+a+"="+(9*a));
+        }
+        Boolean isAdult=false;
+        float D=21.22999999999999999f;
+        System.out.println(name);
+//        System.out.println(c);
+        System.out.println(isAdult);
+//        System.out.println(sum);
+o
+//        primitive data types                               128 64 32 16  8  4 2  1
+//           => byte(1byte),int(4bytes) ,float(4bytes),double(8bytes),short(2bytes),long(8bytes)
+        byte a=12;
+    }
+}
