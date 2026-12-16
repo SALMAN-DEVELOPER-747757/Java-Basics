@@ -3,12 +3,14 @@ public class Main{
 
         String name="Salman khan";
         int c=1;
+        int b=10;
         for(int a=1;a<=10;a++){
             System.out.println("9*"+a+"="+(9*a));
         }
         Boolean isAdult=false;
         float D=21.22999999999999999f;
         System.out.println(name);
+        System.out.println(b);
         System.out.println(c);
         System.out.println(isAdult);
 //        System.out.println(sum);
