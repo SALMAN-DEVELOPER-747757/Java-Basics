@@ -4,6 +4,8 @@ public class Main{
         String name="Salman khan";
         int c=1;
         int b=10;
+        int v=300;
+        System.out.println(v);
         for(int a=1;a<=10;a++){
             System.out.println("9*"+a+"="+(9*a));
         }
