@@ -5,6 +5,7 @@ public class Main{
         int c=1;
         int b=10;
         int v=300;
+        int sum=c+b+v;
         System.out.println(v);
         for(int a=1;a<=10;a++){
             System.out.println("9*"+a+"="+(9*a));
@@ -15,7 +16,7 @@ public class Main{
         System.out.println(b);
         System.out.println(c);
         System.out.println(isAdult);
-//        System.out.println(sum);
+        System.out.println(sum);
 
 //        primitive data types                               128 64 32 16  8  4 2  1
 //           => byte(1byte),int(4bytes) ,float(4bytes),double(8bytes),short(2bytes),long(8bytes)
