@@ -35,5 +35,27 @@ public class Main{
         int [] numbers={10,20,30,40,50};
         System.out.println(My);
         System.out.println(numbers[2]);
+
+//        Operators in Java
+//        operand  + operator + operand
+
+        int num1=30, num2=90;
+        System.out.print("The values of num1 and num2 is =");
+        System.out.println(num1-num2);
+
+        System.out.print("The values of num1 and num2 is =");
+        System.out.println(num1*num2);
+
+        System.out.print("The values of num1 and num2 is =");
+        System.out.println(num1/num2);
+
+        System.out.print("The values of num1 and num2 is =");
+        System.out.println(num1%num2);
+
+        System.out.print("The values of num1 and num2 is =");
+        System.out.println(num1+num2);
+
+
+
     }
 }
