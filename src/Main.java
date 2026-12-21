@@ -54,6 +54,12 @@ public class Main{
 
         System.out.print("The values of num1 and num2 is =");
         System.out.println(num1+num2);
+        System.out.println(num1++);
+        System.out.println(++num1);
+        System.out.println(num1--);
+        System.out.println(--num1);
+
+
 
 
 
