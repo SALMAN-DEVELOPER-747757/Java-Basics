@@ -87,5 +87,22 @@ public class Main{
 //        System.out.println(namee+ "From\\ "+city);
 //        System.out.println(namee+ "From \t" +city);
 //        System.out.println(namee+ "From\n" +city);
+
+
+
+            int num1=4,num2=6;
+            System.out.println(Math.max(num1,num2));
+            System.out.println(Math.min(num1,num2));
+            System.out.println(Math.sqrt(num1));
+            System.out.println(Math.sqrt(num2));
+            System.out.println(Math.abs(6));
+            System.out.println(Math.random());
+
+        System.out.println(5+(9-5)*Math.random());
+        System.out.println(5+(9-5)*Math.random());
+        System.out.println(5+(9-5)*Math.random());
+        System.out.println(5+(9-5)*Math.random());
+        System.out.println(5+(9-5)*Math.random());
+
     }
 }
