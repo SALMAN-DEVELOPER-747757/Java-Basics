@@ -75,13 +75,17 @@ public class Main{
 //        String types
         String namee="Berlin";
         String city="Germany";
-        System.out.println(namee.length());
-        System.out.println(namee.toUpperCase());
-        System.out.println(namee.toLowerCase());
-
-        System.out.println(namee+ "From \" "+city);
-        System.out.println(namee+ "From\\ "+city);
-        System.out.println(namee+ "From \t" +city);
-        System.out.println(namee+ "From\n" +city);
+            System.out.println(namee.contains("Berlin"));
+            System.out.println(namee.charAt(2));
+            System.out.println(namee.indexOf("lin"));
+            System.out.println(city.endsWith("many"));
+//        System.out.println(namee.length());
+//        System.out.println(namee.toUpperCase());
+//        System.out.println(namee.toLowerCase());
+//
+//        System.out.println(namee+ "From \" "+city);
+//        System.out.println(namee+ "From\\ "+city);
+//        System.out.println(namee+ "From \t" +city);
+//        System.out.println(namee+ "From\n" +city);
     }
 }
