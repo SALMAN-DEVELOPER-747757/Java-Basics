@@ -104,6 +104,7 @@ public class Main{
         System.out.println(5+(9-5)*Math.random());
         System.out.println(5+(9-5)*Math.random());
             System.out.println(5+(9-5)*Math.random());
+        System.out.println(5+(9-5)*Math.random());
 
     }
 }
