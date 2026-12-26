@@ -62,23 +62,17 @@ public class Main{
 
 
 
-//Taking user input in Java
-//        Scanner scan=new Scanner(System.in);
-//        System.out.println("Enter your Name");
-//        System.out.println("Enter your age");
-//        String input=scan.next();
-//        int age=scan.nextInt();
-//        System.out.println(input);
-//        System.out.println(age);
+
+
 
 
 //        String types
-        String namee="Berlin";
-        String city="Germany";
-            System.out.println(namee.contains("Berlin"));
-            System.out.println(namee.charAt(2));
-            System.out.println(namee.indexOf("lin"));
-            System.out.println(city.endsWith("many"));
+//        String namee="Berlin";
+//        String city="Germany";
+//            System.out.println(namee.contains("Berlin"));
+//            System.out.println(namee.charAt(2));
+//            System.out.println(namee.indexOf("lin"));
+//            System.out.println(city.endsWith("many"));
 //        System.out.println(namee.length());
 //        System.out.println(namee.toUpperCase());
 //        System.out.println(namee.toLowerCase());
@@ -90,21 +84,43 @@ public class Main{
 
 
 
-            int num1=4,num2=6;
-            System.out.println(Math.max(num1,num2));
-            System.out.println(Math.min(num1,num2));
-            System.out.println(Math.sqrt(num1));
-            System.out.println(Math.sqrt(num2));
-            System.out.println(Math.abs(6));
-            System.out.println(Math.random());
+//            int num1=4,num2=6;
+//            System.out.println(Math.max(num1,num2));
+//            System.out.println(Math.min(num1,num2));
+//            System.out.println(Math.sqrt(num1));
+//            System.out.println(Math.sqrt(num2));
+//            System.out.println(Math.abs(6));
+//            System.out.println(Math.random());
+//
+//        System.out.println(5+(9-5)*Math.random());
+//        System.out.println(5+(9-5)*Math.random());
+//        System.out.println(5+(9-5)*Math.random());
+//        System.out.println(5+(9-5)*Math.random());
+//        System.out.println(5+(9-5)*Math.random());
+//            System.out.println(5+(9-5)*Math.random());
+//        System.out.println(5+(9-5)*Math.random());
 
-        System.out.println(5+(9-5)*Math.random());
-        System.out.println(5+(9-5)*Math.random());
-        System.out.println(5+(9-5)*Math.random());
-        System.out.println(5+(9-5)*Math.random());
-        System.out.println(5+(9-5)*Math.random());
-            System.out.println(5+(9-5)*Math.random());
-        System.out.println(5+(9-5)*Math.random());
+
+
+        //Taking user input in Java
+        Scanner scan=new Scanner(System.in);
+//        System.out.println("Enter your Name");
+        System.out.println("Enter your age");
+//        String input=scan.next();
+        int age=scan.nextInt();
+
+
+//        If else condition
+        if(age>=18){
+            System.out.println("you are not a kid");
+        }
+        else if(age<18){
+            System.out.println("you are not mature");
+        }
+        else {
+            System.out.println("You are a Kid");
+        }
+
 
     }
 }
