@@ -1,4 +1,3 @@
-import java.sql.Array;
 import java.util.Scanner;
 
 public class Main{
@@ -37,8 +36,8 @@ public class Main{
 //        System.out.println(My);
 //        System.out.println(numbers[2]);
 //
-////        Operators in Java
-////        operand  + operator + operand
+//       Operators in Java
+//        operand  + operator + operand
 //
 //        int num1=30, num2=90;
 //        System.out.print("The values of num1 and num2 is =");
@@ -104,21 +103,38 @@ public class Main{
 
         //Taking user input in Java
         Scanner scan=new Scanner(System.in);
-//        System.out.println("Enter your Name");
+//  System.out.println("Enter your Name");
         System.out.println("Enter your age");
-//        String input=scan.next();
-        int age=scan.nextInt();
+//   String input=scan.next();
+      int age=scan.nextInt();
 
 
 //        If else condition
-        if(age>=18){
-            System.out.println("you are not a kid");
-        }
-        else if(age<18){
-            System.out.println("you are not mature");
-        }
-        else {
-            System.out.println("You are a Kid");
+//         if(age>=18){
+//            System.out.println("you are not a kid");
+//        }
+//        else if(age<18){
+//            System.out.println("you are not mature");
+//        }
+//        else {
+//            System.out.println("You are a Kid");
+//        }
+//Switch statement i java
+        switch(age){
+            case 18:
+                System.out.println("You are 18 years old guy");
+                 break;
+            case 30:
+                System.out.println("You are 30 years old guy");
+                break;
+            case 60:
+                System.out.println("You are 60 years old guy");
+                break;
+            case 100:
+                System.out.println("You are 100 years old guy");
+               break;
+            default:
+                System.out.println("you are not old guy still!");
         }
 
 
