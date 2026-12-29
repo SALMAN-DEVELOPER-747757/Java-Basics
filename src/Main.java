@@ -133,6 +133,11 @@ public class Main{
             case 100:
                 System.out.println("You are 100 years old guy");
                break;
+            case 1000:
+                System.out.println("You are 100 years old guy");
+                break;
+
+
             default:
                 System.out.println("you are not old guy still!");
         }
